@@ -6,7 +6,6 @@ async function getTranding() {
     const movies = data.results || [];
     const movieContainer = document.getElementById("trendingMovies");
 
-    // Clear previous content
     while (movieContainer.firstChild) {
         movieContainer.removeChild(movieContainer.firstChild);
     }
